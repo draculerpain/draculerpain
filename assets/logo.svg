@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Logo Draculer</title>
+  <desc id="logoDesc">Con dơi vàng trước cằm trăng đỏ trên nền tím đỏ, kèm hoa đào.</desc>
+  <defs>
+    <radialGradient id="bg" cx="32%" cy="22%" r="85%">
+      <stop offset="0" stop-color="#b31a35"/>
+      <stop offset="0.5" stop-color="#7d0c1f"/>
+      <stop offset="1" stop-color="#3b040d"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2bf"/>
+      <stop offset="0.45" stop-color="#f4c542"/>
+      <stop offset="1" stop-color="#cf9517"/>
+    </linearGradient>
+    <linearGradient id="goldDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe28a"/>
+      <stop offset="1" stop-color="#d39a1c"/>
+    </linearGradient>
+    <mask id="moonCut">
+      <rect width="640" height="640" fill="#000"/>
+      <circle cx="292" cy="246" r="142" fill="#fff"/>
+      <circle cx="336" cy="214" r="116" fill="#000"/>
+    </mask>
+    <clipPath id="wingClip">
+      <path d="M320 430 L140 340 L200 400 L178 420 L250 455 L228 485 L300 505 L320 475 L340 505 L412 485 L390 455 L462 420 L440 400 L500 340 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="640" rx="158" fill="url(#bg)"/>
+  <circle cx="320" cy="320" r="272" fill="none" stroke="#f4c542" stroke-opacity="0.16"/>
+  <circle cx="320" cy="320" r="246" fill="none" stroke="#ffe6a7" stroke-opacity="0.08"/>
+
+  <circle cx="292" cy="246" r="142" fill="url(#gold)" mask="url(#moonCut)"/>
+
+  <g fill="#fff1bd" opacity="0.9">
+    <path d="M520 210 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+    <path d="M120 470 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z" opacity="0.75"/>
+    <path d="M540 520 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" opacity="0.6"/>
+  </g>
+
+  <g>
+    <path d="M320 430 L140 340 L200 400 L178 420 L250 455 L228 485 L300 505 L320 475 L340 505 L412 485 L390 455 L462 420 L440 400 L500 340 Z" fill="url(#goldDeep)"/>
+    <g clip-path="url(#wingClip)" stroke="#b07a12" stroke-opacity="0.45" stroke-width="2.5" fill="none">
+      <path d="M320 430 L200 360"/>
+      <path d="M320 430 L255 445"/>
+      <path d="M320 430 L300 500"/>
+      <path d="M320 430 L440 360"/>
+      <path d="M320 430 L385 445"/>
+      <path d="M320 430 L340 500"/>
+    </g>
+  </g>
+
+  <path d="M320 404 C306 414 300 440 302 470 C304 500 312 522 320 532 C328 522 336 500 338 470 C340 440 334 414 320 404 Z" fill="url(#goldDeep)"/>
+  <ellipse cx="320" cy="408" rx="26" ry="22" fill="url(#goldDeep)"/>
+  <path d="M300 398 L306 366 L320 392 Z" fill="url(#goldDeep)"/>
+  <path d="M340 398 L334 366 L320 392 Z" fill="url(#goldDeep)"/>
+  <circle cx="311" cy="406" r="3.2" fill="#3b040d"/>
+  <circle cx="329" cy="406" r="3.2" fill="#3b040d"/>
+
+  <g transform="translate(124 548)">
+    <g fill="#ff8fab" opacity="0.92">
+      <ellipse cx="0" cy="-20" rx="15" ry="7"/>
+      <ellipse cx="0" cy="-20" rx="15" ry="7" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-20" rx="15" ry="7" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-20" rx="15" ry="7" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-20" rx="15" ry="7" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="7" fill="url(#gold)"/>
+  </g>
+</svg>
